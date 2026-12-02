@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Lao:wght@400;500;600&display=swap');
+.stApp {font-family:Inter,'Noto Sans Lao',sans-serif;background:#000;color:#F4F4F5;}
+[data-testid="stSidebar"] {background:#111114;border-right:1px solid #27272A;}
+[data-testid="stHeader"] {background:#000;}
+[data-testid="stMetric"] {background:#111114;border:1px solid #27272A;border-radius:12px;padding:16px;}
+[data-testid="stMetricValue"] {font-variant-numeric:tabular-nums;}
+[data-testid="stVerticalBlockBorderWrapper"] {border-color:#27272A;}
+[data-testid="stMarkdownContainer"] p {line-height:1.6;}
+.la-meta {color:#A1A1AA;font-size:13px;}
+.la-notice {background:#111C2D;border:1px solid #27476b;border-radius:10px;padding:12px 16px;color:#d2e1f5;margin-bottom:16px;}
+.la-brand {font-size:20px;font-weight:600;color:#34D399;}
+.stButton button[kind="primary"], .stFormSubmitButton button[kind="primary"] {color:#000;background:#34D399;}
+@media(max-width:640px){.block-container{padding:3.5rem 1rem 1rem;} [data-testid="stHorizontalBlock"] {flex-wrap:wrap;} [data-testid="stColumn"] {min-width: min(100%, 220px);flex:1 1 100%;}}
