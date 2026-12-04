@@ -371,3 +371,6 @@ Research prototype | Dataset V2 | Model V3
 [Launch demo](https://laoagri.streamlit.app) · [Report an issue](https://github.com/DragonA86/LaoAgri_suitability_Arabica_predictive-model/issues)
 
 </div>
+
+## Presentation
+This is our presentation: [LaoAgri-Suitability Presentation](https://canva.link/monml0qud9vx80v)
